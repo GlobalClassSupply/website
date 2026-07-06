@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | Global Class 1 Supply LLC</title>
+<meta name="description" content="Contact Global Class 1 Supply LLC via WhatsApp, email or phone. We reply to quote requests within 48 hours." />
+<link rel="icon" type="image/png" href="images/brand/favicon-32.png" />
+<link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+<div id="header-root"></div>
+
+<main>
+  <!-- Hero -->
+  <section class="section section--muted">
+    <div class="container section-head section-head--flush">
+      <span class="eyebrow">CONTACT US</span>
+      <h1 class="section-title">Let's talk about what your facility needs</h1>
+      <p class="section-sub">Send us a message or reach out on WhatsApp and our team will get back to you with pricing, availability and lead times.</p>
+    </div>
+  </section>
+
+  <!-- Methods -->
+  <section class="section--white methods-grid">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2 class="section-title">Reach us your way</h2>
+      </div>
+      <div class="grid grid--3">
+        <a href="#" class="card-value" data-whatsapp="Hello! I would like to get in touch with Global Class 1 Supply.">
+          <div class="card-value__chip"><span class="material-symbols-rounded" aria-hidden="true">chat</span></div>
+          <h3 class="card-value__title">WhatsApp</h3>
+          <p class="card-value__desc" id="contact-whatsapp-desc">Fastest replies for quotes and orders.</p>
+        </a>
+        <a href="#" class="card-value" id="contact-email-card">
+          <div class="card-value__chip"><span class="material-symbols-rounded" aria-hidden="true">mail</span></div>
+          <h3 class="card-value__title">Email</h3>
+          <p class="card-value__desc" id="contact-email-desc">We reply within one business day.</p>
+        </a>
+        <a href="#" class="card-value" id="contact-call-card">
+          <div class="card-value__chip"><span class="material-symbols-rounded" aria-hidden="true">call</span></div>
+          <h3 class="card-value__title">Call us</h3>
+          <p class="card-value__desc" id="contact-call-desc">Mon to Fri, 9am to 6pm EST.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form band -->
+  <section class="section--navy">
+    <div class="container contact-form-band">
+      <form class="form-card" id="contact-form">
+        <h2>Send us a message</h2>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="field-name">Full name</label>
+            <input type="text" id="field-name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-field">
+            <label for="field-email">Email</label>
+            <input type="email" id="field-email" name="email" placeholder="jane@clinic.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="field-company">Company / facility</label>
+          <input type="text" id="field-company" name="company" placeholder="Clinic, hospital, funeral home or distributor" />
+        </div>
+        <div class="form-field">
+          <label for="field-message">Message</label>
+          <textarea id="field-message" name="message" placeholder="Tell us which products and quantities you need..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">
+          <span class="material-symbols-rounded" aria-hidden="true">chat</span>
+          <span>Send via WhatsApp</span>
+        </button>
+      </form>
+
+      <aside class="info-panel">
+        <span class="eyebrow eyebrow--onDark">PREFER TO CHAT NOW?</span>
+        <h3 class="info-panel__heading">Message us on WhatsApp</h3>
+        <p class="info-panel__body">Skip the form and talk to our team directly. We answer quotes and product questions throughout the business day.</p>
+        <a href="#" class="btn btn--white" data-whatsapp="Hello! I would like to request a quote from Global Class 1 Supply.">
+          <span class="material-symbols-rounded" aria-hidden="true">chat</span>
+          <span>Chat on WhatsApp</span>
+        </a>
+        <div class="info-divider"></div>
+        <div class="info-row">
+          <span class="material-symbols-rounded" aria-hidden="true">schedule</span>
+          <div>
+            <div class="info-row__title">Business hours</div>
+            <div class="info-row__desc" id="contact-hours">Mon to Fri, 9:00am to 6:00pm EST</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="material-symbols-rounded" aria-hidden="true">location_on</span>
+          <div>
+            <div class="info-row__title">Our hub</div>
+            <div class="info-row__desc" id="contact-hub">Hollywood, Florida, USA</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="material-symbols-rounded" aria-hidden="true">bolt</span>
+          <div>
+            <div class="info-row__title">Response time</div>
+            <div class="info-row__desc">Within one business day</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div id="footer-root"></div>
+
+<script src="js/site-data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

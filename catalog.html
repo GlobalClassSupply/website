@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Product Catalog | Global Class 1 Supply LLC</title>
+<meta name="description" content="Browse certified Class 1 medical and funeral/crematory supplies from Global Class 1 Supply LLC. Request a quote on any item via WhatsApp." />
+<link rel="icon" type="image/png" href="images/brand/favicon-32.png" />
+<link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="catalog">
+<div id="header-root"></div>
+
+<main>
+  <section class="section--muted">
+    <div class="container catalog-hero">
+      <span class="eyebrow">PRODUCT CATALOG</span>
+      <h1 class="catalog-hero__title">Browse our Class 1 medical &amp; funeral supplies</h1>
+      <p class="catalog-hero__subtitle">Certified, FDA-compliant products across our Medical and Funeral &amp; Crematory divisions. Request a quote on any item via WhatsApp.</p>
+      <label class="search-bar">
+        <span class="material-symbols-rounded" aria-hidden="true">search</span>
+        <input type="search" id="catalog-search" placeholder="Search products..." aria-label="Search products" />
+      </label>
+    </div>
+  </section>
+
+  <section class="section--white">
+    <div class="container catalog-layout">
+      <div class="filters" id="catalog-filters">
+        <button type="button" class="filter-chip is-active" data-filter="all">All Products</button>
+        <button type="button" class="filter-chip" data-filter="medical">Medical</button>
+        <button type="button" class="filter-chip" data-filter="funeral">Funeral</button>
+      </div>
+      <div class="catalog-grid" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <section class="section--blue">
+    <div class="container cta-band">
+      <h2 class="cta-band__title">Can't find what you're looking for?</h2>
+      <p class="cta-band__subtitle">Send us your product list on WhatsApp — most requests get a stock and pricing reply within 48 hours.</p>
+      <div class="cta-band__buttons">
+        <a href="#" class="btn btn--white" data-whatsapp="Hello! Here is the product list I'm looking for:">
+          <span class="material-symbols-rounded" aria-hidden="true">chat</span>
+          <span>Send your list on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="footer-root"></div>
+
+<script src="js/site-data.js"></script>
+<script src="js/render-cards.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
