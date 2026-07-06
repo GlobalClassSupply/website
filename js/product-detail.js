@@ -27,7 +27,7 @@
   function renderNotFound() {
     var root = document.getElementById("product-root");
     root.innerHTML =
-      '<div class="container" style="padding: 80px 0; text-align:center;">' +
+      '<div class="container" style="padding-top: 80px; padding-bottom: 80px; text-align:center;">' +
       '<h1 class="section-title" style="margin-bottom:12px;">Product not found</h1>' +
       '<p class="section-sub" style="margin: 0 auto 24px;">This item may have moved. Browse our full catalog instead.</p>' +
       '<a href="catalog.html" class="btn btn--primary" style="display:inline-flex;">View Catalog</a>' +

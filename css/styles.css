@@ -110,7 +110,8 @@ select {
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 48px;
+  padding-left: 48px;
+  padding-right: 48px;
 }
 
 .section {
@@ -395,7 +396,10 @@ select {
 }
 
 .mobile-nav .btn {
+  display: inline-flex;
   margin-top: 24px;
+  padding: 13px 22px;
+  border-bottom: none;
 }
 
 /* ---------- Footer ---------- */
@@ -479,7 +483,8 @@ select {
   display: flex;
   align-items: center;
   gap: 56px;
-  padding: 76px 0;
+  padding-top: 76px;
+  padding-bottom: 76px;
 }
 
 .hero__text {
@@ -775,7 +780,8 @@ a.card-value:hover {
   align-items: center;
   gap: 22px;
   text-align: center;
-  padding: 68px 0;
+  padding-top: 68px;
+  padding-bottom: 68px;
 }
 
 .cta-band__title {
@@ -818,7 +824,8 @@ a.card-value:hover {
 
 /* ---------- Catalog page ---------- */
 .catalog-hero {
-  padding: 56px 0;
+  padding-top: 56px;
+  padding-bottom: 56px;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -870,7 +877,8 @@ a.card-value:hover {
 }
 
 .catalog-layout {
-  padding: 56px 0;
+  padding-top: 56px;
+  padding-bottom: 56px;
 }
 
 .filters {
@@ -924,7 +932,8 @@ a.card-value:hover {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 22px 0;
+  padding-top: 22px;
+  padding-bottom: 22px;
   flex-wrap: wrap;
 }
 
@@ -952,7 +961,8 @@ a.card-value:hover {
 .product-main {
   display: flex;
   gap: 56px;
-  padding: 12px 0 60px;
+  padding-top: 12px;
+  padding-bottom: 60px;
 }
 
 .gallery {
@@ -1094,7 +1104,8 @@ a.card-value:hover {
 .details-section {
   display: flex;
   gap: 48px;
-  padding: 56px 0;
+  padding-top: 56px;
+  padding-bottom: 56px;
 }
 
 .details-section__desc {
@@ -1160,7 +1171,8 @@ a.card-value:hover {
 }
 
 .related-section {
-  padding: 56px 0;
+  padding-top: 56px;
+  padding-bottom: 56px;
   display: flex;
   flex-direction: column;
   gap: 28px;
@@ -1177,7 +1189,8 @@ a.card-value:hover {
   display: flex;
   align-items: center;
   gap: 56px;
-  padding: 72px 0;
+  padding-top: 72px;
+  padding-bottom: 72px;
 }
 
 .about-hero__text {
@@ -1213,7 +1226,8 @@ a.card-value:hover {
   display: flex;
   align-items: center;
   gap: 56px;
-  padding: 72px 0;
+  padding-top: 72px;
+  padding-bottom: 72px;
 }
 
 .story__image {
@@ -1256,7 +1270,8 @@ a.card-value:hover {
   justify-content: space-between;
   gap: 24px;
   flex-wrap: wrap;
-  padding: 64px 0;
+  padding-top: 64px;
+  padding-bottom: 64px;
 }
 
 .stats-band__item {
@@ -1286,7 +1301,8 @@ a.card-value:hover {
 .contact-form-band {
   display: flex;
   gap: 48px;
-  padding: 72px 0;
+  padding-top: 72px;
+  padding-bottom: 72px;
   align-items: flex-start;
 }
 
@@ -1406,7 +1422,8 @@ a.card-value:hover {
    ========================================================================== */
 @media (max-width: 1024px) {
   .container {
-    padding: 0 32px;
+    padding-left: 32px;
+    padding-right: 32px;
   }
 
   .nav-links {
@@ -1430,7 +1447,8 @@ a.card-value:hover {
   .story {
     flex-direction: column;
     gap: 40px;
-    padding: 56px 0;
+    padding-top: 56px;
+    padding-bottom: 56px;
     text-align: left;
   }
 
@@ -1505,15 +1523,18 @@ a.card-value:hover {
    ========================================================================== */
 @media (max-width: 640px) {
   .container {
-    padding: 0 20px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
   .section {
-    padding: 52px 0;
+    padding-top: 52px;
+    padding-bottom: 52px;
   }
 
   .section--tight {
-    padding: 40px 0;
+    padding-top: 40px;
+    padding-bottom: 40px;
   }
 
   .logo-lockup__word {
